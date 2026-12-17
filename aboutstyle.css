@@ -1,0 +1,25 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(131, 187, 224);
+}
+h1 p {
+  box-shadow: 5px 5px 15px 5px black;
+}
+header {
+    background-color: rgb(21, 71, 104);
+    padding: 20px;
+}
+
+
+.link-header {
+    text-decoration: none;
+    color:black;
+    font-size: 20px;
+    border: 2px dotted black;
+    padding: 5px;
+ 
+}
+.link-header:hover {
+color: white;
+border: 2px dashed white;
+}
