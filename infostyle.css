@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+    background-color:rgb(172, 195, 238) ;
+}
+.link-text {
+text-decoration: none;
+color: darkblue;
+}
+.link-header {
+    text-decoration: none;
+    color: black;
+    border: 3px dotted black;
+    margin: 5px;
+    padding: 5px;
+    font-size: 20px;
+}
+.link-header:hover {
+color: white;
+border: 3px dotted white;
+}
+.link-header:focus{
+    color: white;
+    border:3px dashed white;
+}
