@@ -1,0 +1,25 @@
+body {
+    font-family: sans-serif;
+    background-color:rgb(172, 195, 238) ;
+}
+.link-header{
+    text-decoration: none;
+    color: black;
+    border: 3px dotted black;
+    padding: 5px;
+    margin: 5px;
+    font-size: 23px;
+}
+.link-nav{
+    text-decoration: none;
+    color: black;
+    border: 3px dotted black;
+    padding: 5px;
+    margin: 5px;
+    font-size: 23px;
+
+}
+header {
+    padding: 25px;
+}
+
